@@ -1,0 +1,500 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Marcellus&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+:root{
+ --main-font:'Cinzel', serif;
+ --font:'Marcellus', serif;
+ --charcoal: #17130F;
+ --Gold: #C49A45;
+ --sand: #e8d9bb;
+ --terracotte: #8C4932;
+ --Lvory: #f7f0e4;  
+ --brown:#3a2b18;
+}
+.bode{
+    background: url('ezgif.com-optimize\ \(1\).gif');
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-size:100% 100%;
+    background-position: center; 
+    height:100vh;
+    /* border: solid; */
+}/* 
+.bode{
+  height: 100%;
+} */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+   
+}
+nav .logo{
+    color: var(--Gold);
+    font-size: 35px;
+    font-weight: bold;
+    font-family: var(--main-font);
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: var(--sand);
+    text-decoration: none;
+}
+
+nav .links {
+    display: none;
+    gap: 25px;
+    font-family: var(--main-font);
+}
+
+nav .links.show {
+    display: flex;
+}
+
+nav button {
+    background: none;
+    border: solid;
+    background-color: var(--brown);
+    color: var(--Gold);
+    border-radius: 8px;
+   
+}
+nav button:hover{
+    cursor: pointer;
+}
+.content{
+    margin-top: 65vh;
+
+}
+
+h2{
+    text-align: center;
+    color:  var(--Gold);
+    font-family: var(--main-font);
+    font-size: 25px;
+   /*  border: solid; */
+    width: 35%;
+    
+    margin-left: 33%;
+    margin-right: auto; 
+   /*  margin-bottom: 3%; */
+   text-shadow: 2px 1px var(--charcoal);
+   
+}
+h3{
+    width: 25%;
+    text-align: right;
+    color: var(--Gold);
+    font-family: var(--main-font);
+    font-size: 25px;
+    margin-left: 37%;
+    margin-right: auto; 
+    text-shadow: 2px 1px var(--charcoal);
+   
+    
+}
+
+
+/*-----Collection page----- */
+.collect{
+ background-color: var(--charcoal);
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 85%;
+    margin: 40px auto;
+   
+}
+
+.hiero{
+     text-align: center;
+    color: var(--Gold);
+    font-size: 25px;
+}
+.coll{
+    text-align: center;
+    color: var(--Gold);
+}
+
+
+.gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.gallery:hover .item img{
+    transform: scale(0.85);
+}
+.gallery:hover .item img.active{
+    transform: scale(1.15)  translateY(-7px);
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 8px 18px var(--Gold); 
+
+}
+.item {
+    height: 300px;
+    overflow: visible;
+    position: relative;   
+}
+.item img{
+    transition: transform 0,5s ease;
+}
+
+.item:first-child {
+   height: 400px;
+   grid-column: 1/3;
+}
+
+.item:nth-child(2) {
+  height: 400px;
+}
+
+.item:nth-child(3) {
+  height: 400px;
+}
+
+.item:nth-child(4) {
+      margin-top: 40px;
+
+}
+.item:nth-child(5) {
+   height: 400px;
+}
+.item:nth-child(6) {
+   grid-column: 1/3 ;
+  /*  height: 30%;
+  /*  border: solid; */ 
+}
+
+/* .item:nth-child(6) img{
+    /* object-fit: cover;
+    width: 100%;
+    height: 100%;
+    /* border: solid; 
+} 
+
+/* .item:nth-child(7) {
+    /*  grid-column: 1/3; 
+} 
+*/
+
+.item:nth-child(8) {
+ width: 150%;
+    /* right:vh  */
+}
+.item:nth-child(9) {
+   grid-column: 3/3; 
+   width: 150%;
+
+   right:30vh
+    
+}
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--charcoal);
+    z-index: 1000;
+}
+
+.modal-content {
+    background: var(--charcoal);
+    color: var(--sand);
+    width: 60%;
+    margin: 10% auto;
+    padding: 30px;
+    border: 2px solid var(--Gold);
+    text-align: center;
+}
+
+.modal-content h2 {
+    color: var(--Gold);
+    font-family: var(--main-font);
+}
+
+.modal-content p {
+    font-family: var(--font);
+    margin: 15px 0;
+}
+
+.close {
+    color: var(--Gold);
+    font-size: 35px;
+    display: block;
+    text-align: right;
+}
+/*-----About-Page----*/
+.about {
+    background:var(--charcoal);
+    color: var(--Lvory);
+    padding: 50px 10%;
+}
+
+.about h1 {
+    color: var(--Gold);
+    font-family: var(--main-font);
+    font-size: 40px;
+    text-align: center;
+}
+
+.txt {
+    color: var(--sand);
+    font-family: var(--font);
+    text-align: center;
+    margin: 15px 0 60px;
+}
+
+.aboutt {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 70px;
+}
+
+.aboutt img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.text {
+    width: 50%;
+}
+
+.second, .first {
+    color: var(--Gold);
+    font-family: var(--main-font);
+    font-size: 28px;
+    margin-bottom: 20px;
+    width: 40%;
+}
+.first{
+    text-align: left;
+}
+
+.text p {
+    color: var(--sand);
+    font-family: var(--font);
+    font-size: 17px;
+    line-height: 1.8;
+}
+.last{
+    width: 65%;
+    margin-left: 0;
+    margin-right: auto;
+   /*  border: solid; */
+}
+.hierog {
+    color: var(--Gold);
+    font-size: 60px;
+    text-align: center;
+    margin:35px 0;
+   /*  border: solid; */
+   
+    letter-spacing: 3px;
+}
+/* tichetsss---*/
+.tickets {
+    background:var(--charcoal);
+    color: var(--Lvory);
+    min-height: 100vh;
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.tickets h1 {
+    color:var(--Gold);
+    font-family: var(--main-font);
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.tickets .tex {
+    color: var(--sand);
+    font-family: var(--font);
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.ticket {
+    border: 1px solid var(--Gold);
+    padding: 30px 20px;
+    background: var(--charcoal);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ticket h2 {
+    color: var(--Gold);
+    font-family: var(--main-font);
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.ticket p {
+    color: var(--sand);
+    font-family: var(--font);
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.ticket h3 {
+    color: var(--Gold);
+    font-family: var(--font);
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.ticket button,
+.booking button {
+    background: var(--Gold);
+    color: var(--charcoal);
+    border: none;
+    padding: 12px 25px;
+    font-family: var(--font);
+    font-size: 16px;
+}
+
+.booking {
+    width: 70%;
+    margin: auto;
+    padding: 35px;
+    border: 1px solid var(--Gold);
+    background: var(--charcoal);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.booking h2 {
+    color: var(--Gold);
+    font-family: var(--main-font);
+    margin-bottom: 30px;
+}
+
+.booking label {
+    color: var(--sand);
+    font-family: var(--font);
+    margin-bottom: 10px;
+}
+
+.booking input {
+    width: 70%;
+    padding: 12px;
+    margin-bottom: 25px;
+    background: var(--charcoal);
+    color: var(--Lvory);
+    border: 1px solid var(--Gold);
+}
+
+.booking h3 {
+    color: var(--Gold);
+    font-family: var(--font);
+    margin: 15px 0 25px;
+}
+.ticket.selected {
+    border: 2px solid var(--Lvory);
+    background: var(--brown);
+}
+
+.confirmation {
+    display: none;
+    color: var(--Gold);
+    text-align: center;
+    font-family: var(--font);
+    margin: 25px;
+}
+.item {
+    position: relative;
+}
+
+.item img {
+    transition: transform 0.5s ease;
+}
+
+.item img.active {
+    transform: scale(1.4);
+    position: relative;
+    z-index: 10;
+}
+
+@media (max-width: 600px) {
+
+    .tickets {
+        padding: 30px 5%;
+    }
+
+    .tickets h1 {
+        font-size: 30px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .ticket:last-child {
+        grid-column: auto;
+    }
+
+    .ticket {
+        padding: 25px 15px;
+    }
+
+    .ticket h2 {
+        font-size: 20px;
+    }
+
+    .ticket h3 {
+        font-size: 22px;
+    }
+
+    .booking {
+        width: 100%;
+        padding: 25px 15px;
+    }
+
+    .booking input {
+        width: 100%;
+    }
+
+    .booking h2 {
+        font-size: 21px;
+    }
+
+    .booking h3 {
+        font-size: 20px;
+    }
+
+    .ticket button,
+    .booking button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+}
